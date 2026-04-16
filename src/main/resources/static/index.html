@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wei Todo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+    <section class="workspace" aria-labelledby="page-title">
+        <div class="header">
+            <div>
+                <p class="eyebrow">Spring Boot Todo</p>
+                <h1 id="page-title">Wei Todo</h1>
+            </div>
+            <div class="counter" id="counter">0 / 0</div>
+        </div>
+
+        <form class="todo-form" id="todo-form">
+            <input id="todo-input" name="title" type="text" placeholder="新增待辦事項" autocomplete="off" required>
+            <button type="submit">新增</button>
+        </form>
+
+        <ul class="todo-list" id="todo-list"></ul>
+        <p class="empty" id="empty">目前沒有待辦事項</p>
+    </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
